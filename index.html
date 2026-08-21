@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis | Plant Matchmaker</title>
+    <meta name="description" content="Discover your perfect plant match with Blooming Oasis. Premium indoor plants, care guides, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Blooming Oasis</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="product.html">Shop Monstera</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Plant Match</h1>
+            <p>Answer three quick questions and we'll suggest your ideal green companion.</p>
+            
+            <div class="matchmaker-card">
+                <div class="form-group">
+                    <label for="sunlight">Sunlight availability:</label>
+                    <select id="sunlight">
+                        <option value="low">Low Light (North facing)</option>
+                        <option value="medium">Medium Light (East/West facing)</option>
+                        <option value="bright">Bright Indirect (South facing)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="care">Care level:</label>
+                    <select id="care">
+                        <option value="easy">Easy (I forget sometimes)</option>
+                        <option value="medium">Moderate (Weekly routine)</option>
+                        <option value="dedicated">Dedicated (Plant parent)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="pets">Pet friendliness:</label>
+                    <select id="pets">
+                        <option value="yes">Must be pet safe</option>
+                        <option value="no">No pets</option>
+                    </select>
+                </div>
+                <div class="match-result">
+                    <span class="result-label">Your Match:</span>
+                    <strong id="plant-suggestion">The Resilient Snake Plant</strong>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="collage-section">
+        <div class="section-header">
+            <h2>Vibrant Varieties</h2>
+            <p>Bring the lushness of nature indoors.</p>
+        </div>
+        <div class="collage-grid">
+            <div class="collage-item large" style="background-image: url('assets/collage1.webp')"></div>
+            <div class="collage-item" style="background-image: url('assets/collage2.webp')"></div>
+            <div class="collage-item" style="background-image: url('assets/collage3.webp')"></div>
+            <div class="collage-item wide" style="background-image: url('assets/collage4.webp')"></div>
+        </div>
+    </section>
+
+    <section class="sections-grid">
+        <div class="card">
+            <h3>Popular Houseplants</h3>
+            <p>Explore our best-sellers that thrive in any home environment.</p>
+            <a href="#" class="btn-text">View Popular &rarr;</a>
+        </div>
+        <div class="card">
+            <h3>Curated Collections</h3>
+            <p>Themed sets for the bedroom, office, or living room.</p>
+            <a href="#" class="btn-text">View Collections &rarr;</a>
+        </div>
+        <div class="card">
+            <h3>Plant Care Guides</h3>
+            <p>Expert tips to keep your plants happy and healthy year-round.</p>
+            <a href="#" class="btn-text">Read Guides &rarr;</a>
+        </div>
+        <div class="card highlight">
+            <h3>About Blooming Oasis</h3>
+            <p>Learn about our mission to bring nature closer to you.</p>
+            <a href="about.html" class="btn">Our Story</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Blooming Oasis</h2>
+                <p>Greening spaces, one leaf at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

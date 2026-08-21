@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monstera Deliciosa | Blooming Oasis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Blooming Oasis</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html" class="active">Shop Monstera</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="product-layout">
+        <div class="product-media">
+            <!-- Simulated video container using an image placeholder -->
+            <img src="assets/monstera_product.webp" alt="Monstera Growth Stages Video">
+        </div>
+        
+        <div class="product-info">
+            <h1>Monstera Deliciosa</h1>
+            <p class="price">$45.00</p>
+            <p>The iconic "Swiss Cheese Plant" brings instant tropical vibes to any space. Known for its large, distinctive fenestrated leaves, it's a vigorous grower that will reward you with new foliage quickly.</p>
+            
+            <div class="form-group" style="max-width: 300px;">
+                <label for="size">Plant Size</label>
+                <select id="size">
+                    <option value="small">Small (4" Pot)</option>
+                    <option value="medium" selected>Medium (6" Pot)</option>
+                    <option value="large">Large (8" Pot)</option>
+                </select>
+            </div>
+
+            <div class="care-specs">
+                <div class="spec-item">
+                    <h4>Light</h4>
+                    <p>Bright Indirect</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Water</h4>
+                    <p>Every 1-2 Weeks</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Toxicity</h4>
+                    <p>Mildly toxic to pets</p>
+                </div>
+                <div class="spec-item">
+                    <h4>Repotting</h4>
+                    <p>Every 12-18 Months</p>
+                </div>
+            </div>
+
+            <div class="add-ons">
+                <label style="font-weight: 600;">Optional Add-ons:</label>
+                <div class="add-on-item">
+                    <input type="checkbox" id="addon-pot">
+                    <div>
+                        <strong>Ceramic Minimalist Pot</strong>
+                        <p style="margin:0; font-size: 0.9rem; color: var(--text-muted);">+$15.00</p>
+                    </div>
+                </div>
+                <div class="add-on-item">
+                    <input type="checkbox" id="addon-stand">
+                    <div>
+                        <strong>Mid-Century Wood Stand</strong>
+                        <p style="margin:0; font-size: 0.9rem; color: var(--text-muted);">+$25.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn" style="padding: 1.2rem; font-size: 1.1rem;">Add to Cart - $45.00</button>
+        </div>
+    </main>
+
+    <section class="reviews-section">
+        <h2 class="section-header">Plant Parent Tips</h2>
+        
+        <div class="review-card">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold;">S</div>
+                <div>
+                    <h4 style="margin:0; color: var(--text-main);">Sarah M.</h4>
+                    <span style="font-size: 0.8rem; color: var(--text-muted);">Verified Buyer</span>
+                </div>
+            </div>
+            <p>"My Monstera arrived perfectly packaged. Tip: wipe the leaves down with a damp cloth every few weeks to keep them shiny and dust-free!"</p>
+        </div>
+
+        <div class="review-card">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold;">J</div>
+                <div>
+                    <h4 style="margin:0; color: var(--text-main);">James T.</h4>
+                    <span style="font-size: 0.8rem; color: var(--text-muted);">Verified Buyer</span>
+                </div>
+            </div>
+            <p>"Growth is incredible. I added a moss pole after 6 months and the leaves started sizing up massively. Highly recommend getting the wooden stand too, looks great."</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>Blooming Oasis</h2>
+                <p>Greening spaces, one leaf at a time.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
